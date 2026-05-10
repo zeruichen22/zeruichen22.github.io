@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zerui Chen - Personal Page</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #0366d6;
+            --bg-color: #ffffff;
+            --text-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 2rem;
+        }
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5rem;
+            margin-top: 2.5rem;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+        .item-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--secondary-color);
+        }
+        .item-date {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        ul {
+            margin-top: 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 0.4rem;
+        }
+        .highlight {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        .pub-title {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+        .pub-authors {
+            color: #555;
+        }
+        .pub-venue {
+            font-style: italic;
+        }
+        .me {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Zerui Chen</h1>
+        <div class="contact-info">
+            <!-- 替换为你自己的链接 -->
+            <a href="mailto:your.email@example.com">Email</a> | 
+            <a href="https://github.com/yourusername" target="_blank">GitHub</a> | 
+            <a href="https://scholar.google.com/" target="_blank">Google Scholar</a> |
+            <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+        </div>
+        <p>Master Student at Harbin Institute of Technology (HIT)</p>
+    </header>
+
+    <section>
+        <h2>Education</h2>
+        
+        <div class="item-header">
+            <span class="item-title">Harbin Institute of Technology (HIT), M.Eng. in Computer Technology</span>
+            <span class="item-date">Sept. 2023 - Present</span>
+        </div>
+        <ul>
+            <li><span class="highlight">Key Honors:</span> <strong>National Scholarship</strong>, <strong>Heilongjiang Provincial Merit Student</strong> (Top 3%), Model Student of HIT, Special Grade Scholarship (3 times), Tencent Scholarship, HIT Outstanding Student.</li>
+        </ul>
+
+        <div class="item-header">
+            <span class="item-title">Harbin Institute of Technology (HIT), B.Eng. in Information Security</span>
+            <span class="item-date">Sept. 2019 - June 2023</span>
+        </div>
+        <ul>
+            <li><span class="highlight">Key Honors:</span> <strong>National Scholarship</strong>, Spring Breeze Innovation Award (Top 20 university-wide), Top 10 Academic Excellence Star, Outstanding Student Award, Outstanding Graduate Award, Computing Department Star Award, Graduating Student Representative.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Academic Excellence</h2>
+        <ul>
+            <li><strong>Graduate GPA:</strong> 94.22/100 (Ranked 2nd/265)</li>
+            <li><strong>English Proficiency:</strong> <strong>IELTS 7.0</strong> (<strong>Reading: 9.0</strong>, Listening: 6.5, Speaking: 6.0, Writing: 6.0)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Research Experience & Projects</h2>
+
+        <div class="item-header">
+            <span class="item-title">Generative Recommender System | Research Intern @ Huawei</span>
+            <span class="item-date">2025</span>
+        </div>
+        <ul>
+            <li>Developed and optimized a generative recommender system based on HSTU. Accepted by <strong>TheWebConf 2026</strong>.</li>
+            <li><strong>Performance:</strong> Improved Offline AUC by <strong>1.24%</strong> (40M); Online outperformed DLRM with <strong>1.99%</strong> ECPM lift.</li>
+        </ul>
+
+        <div class="item-header">
+            <span class="item-title">Cross-Domain Knowledge Graph Construction | Research Intern @ Huawei</span>
+            <span class="item-date">2024 - 2025</span>
+        </div>
+        <ul>
+            <li>Developed multimodal entity alignment algorithms achieving 95% Hit@100.</li>
+            <li>Improved graph construction efficiency by 23× through asynchronous pipeline design.</li>
+        </ul>
+
+        <div class="item-header">
+            <span class="item-title">Multi-Model Hybrid Reasoning System for Financial Q&A | Zhipu AI Challenge</span>
+            <span class="item-date">2024 - 2025</span>
+        </div>
+        <ul>
+            <li>Created asynchronous multi-agent framework reducing inference latency by 3×.</li>
+            <li>Achieved 65.46% accuracy on complex financial queries (Ranked 2nd/294 teams).</li>
+        </ul>
+
+        <div class="item-header">
+            <span class="item-title">Wilderness Rescue System | National IoT Competition Champion</span>
+            <span class="item-date">2021 - 2022</span>
+        </div>
+        <ul>
+            <li>Integrated Beidou RDSS module achieving 5m positioning accuracy with 99.5% message success rate.</li>
+            <li>Led team to win Huawei Cup (<strong>Top 1 among 1,377 teams nationally</strong>).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Publications</h2>
+        <p><em>* indicates equal contribution.</em></p>
+        <ul>
+            <li>
+                <div class="pub-title">Beyond the Flat Sequence: Hierarchical and Preference-Aware Generative Recommendations</div>
+                <div class="pub-authors"><span class="me">Zerui Chen</span>, H. Chang, T. Liu, C. Zhou, Y. Cao, J. Ding, M. Liu, & B. Qin</div>
+                <div class="pub-venue">The 2026 ACM Web Conference (TheWebConf / WWW), <strong>Oral</strong>, 2026</div>
+            </li>
+
+            <li>
+                <div class="pub-title">How do Language Models Reshape Entity Alignment? A Survey of LM-Driven EA Methods Advances, Benchmarks, and Future</div>
+                <div class="pub-authors"><span class="me">Zerui Chen</span>, H. Fan, Q. Wang, T. He, M. Liu, H. Chang, W. Yu, Z. Li, & B. Qin</div>
+                <div class="pub-venue">Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP</strong>), 2025</div>
+            </li>
+
+            <li>
+                <div class="pub-title">Subgraph-Centric Multi-Agent Reinforcement Learning for Multi-Hop Knowledge Graph Reasoning</div>
+                <div class="pub-authors">T. He*, <span class="me">Zerui Chen*</span>, L. Liao, Y. Cao, Y. Liu, W. Tang, X. Mao, K. Lv, M. Liu, & B. Qin</div>
+                <div class="pub-venue">IEEE Transactions on Knowledge and Data Engineering (<strong>TKDE</strong>), 2025</div>
+            </li>
+
+            <li>
+                <div class="pub-title">Infrared-LLaVA: Enhancing Understanding of Infrared Images in Multi-Modal Large Language Models</div>
+                <div class="pub-authors">S. Jiang, <span class="me">Zerui Chen</span>, J. Liang, Y. Zhao, M. Liu, & B. Qin</div>
+                <div class="pub-venue">Findings of the Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP Findings</strong>), 2024</div>
+            </li>
+
+            <li>
+                <div class="pub-title">Simulation-Free Hierarchical Latent Policy Planning for Proactive Dialogues</div>
+                <div class="pub-authors">T. He, L. Liao, Y. Cao, Y. Liu, Y. Sun, <span class="me">Zerui Chen</span>, M. Liu, & B. Qin</div>
+                <div class="pub-venue">39th AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2025</div>
+            </li>
+
+            <li>
+                <div class="pub-title">Planning Like Human: A Dual-process Framework for Dialogue Planning</div>
+                <div class="pub-authors">T. He, L. Liao, Y. Cao, Y. Liu, M. Liu, <span class="me">Zerui Chen</span>, & B. Qin</div>
+                <div class="pub-venue">62nd Annual Meeting of the Association for Computational Linguistics (<strong>ACL</strong>), 2024</div>
+            </li>
+
+            <li>
+                <div class="pub-title">GUIDE: A Guideline-Guided Dataset for Instructional Video Comprehension</div>
+                <div class="pub-authors">J. Liang, S. Jiang, Z. Wang, H. Pan, <span class="me">Zerui Chen</span>, Z. Chu, M. Liu, R. Fu, Z. Wang, & B. Qin</div>
+                <div class="pub-venue">33rd International Joint Conference on Artificial Intelligence (<strong>IJCAI</strong>), 2024</div>
+            </li>
+        </ul>
+    </section>
+
+    <footer style="text-align: center; margin-top: 4rem; color: #888; font-size: 0.9rem;">
+        <p>&copy; 2026 Zerui Chen. Last updated: May 2026.</p>
+    </footer>
+
+</body>
+</html>
